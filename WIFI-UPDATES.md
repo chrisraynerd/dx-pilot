@@ -1,6 +1,6 @@
 # DX Pilot Wi-Fi updates
 
-Both supported display sizes can check for updates and install compatible firmware over Wi-Fi.
+All supported displays can check for updates and install compatible firmware over Wi-Fi.
 
 ## Check and install
 
