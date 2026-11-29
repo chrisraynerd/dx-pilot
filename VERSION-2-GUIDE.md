@@ -30,12 +30,12 @@ the master red-alert switch to receive these alerts. Normal band/mode filters
 and the additional alert-mode choices still apply. Device settings include
 **DX alerts** and **Rarity/time**.
 
-Alerts pulse red three times and remain visible for 30â€“600 seconds. A repeat
+Alerts pulse red three times and remain visible for 30–600 seconds. A repeat
 needs a newly received newer report within your freshness window (default five
-minutes), after the chosen 3â€“30 minute per-country cooldown. No timer-only repeats.
+minutes), after the chosen 3–30 minute per-country cooldown. No timer-only repeats.
 An alert can be dismissed without recording a contact or confirmation.
 
-**Info â†’ My log & DX alerts** shows the summary, country list and recent alerts.
+**Info → My log & DX alerts** shows the summary, country list and recent alerts.
 Clearing the log summary preserves station, Wi-Fi and display settings.
 
 ## Separate propagation and spot modes
