@@ -1,43 +1,40 @@
 # Weather on the DX Pilot clock
 
-The clock includes a weather panel to the right of the main
-clock. It shows a simple weather symbol, rounded Celsius temperature and a short
-condition such as Light rain or Overcast. Clear weather uses a sun or moon.
-Seconds sit beneath the right edge of the large hours/minutes rather than
-floating farther to the right. UTC/local time, date, sunrise/sunset and the
-optional major-contest panel remain available. Both clock layouts use the panel.
+The clock shows a larger weather symbol, rounded Celsius temperature and a short
+condition such as Light rain or Overcast. Clear conditions use a sun or moon.
+Seconds sit beneath the right edge of the main time. UTC/local time, date,
+sunrise/sunset and the optional major-contest panel remain available.
 
-Weather uses the centre of the station's saved Maidenhead grid locator. The
-location name is still shown in the heading; no browser location permission or
-additional account/API key is required. Changing the station grid changes the
-weather location after saving and restarting.
+Version 0.5.5 uses [MET Norway](https://api.met.no/)'s
+[Locationforecast](https://api.met.no/weatherapi/locationforecast/2.0/documentation)
+hourly forecasts. These describe modelled conditions for the centre of the saved
+Maidenhead grid, rather than measurements at the house. No weather account or API
+key is needed. Changing the station grid changes the weather location after
+saving and restarting.
 
-The source is [Open-Meteo](https://open-meteo.com/), using its
-[current-weather API](https://open-meteo.com/en/docs). These are model-derived
-current conditions, not measurements from a sensor at the house. Data attribution:
-Open-Meteo, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Provider
-attribution is shown on the clock, Info > Sources and web setup. The API's
-[non-commercial terms](https://open-meteo.com/en/terms) apply to the public service;
-this integration does not incorporate the service's application source code.
+Each device requests the forecast directly over verified HTTPS, identifying DX
+Pilot and its website. Normal requests are spaced at least three hours apart,
+with a small random delay and respect for the provider's cache/retry deadlines.
+An initial request is staggered after startup and can take a few minutes while
+other feeds load. Hourly readings then advance from a bounded saved forecast,
+without another request every hour. A normal restart restores that cache.
 
-Successful requests refresh every 30 minutes. Failed requests retry after
-15 minutes. Requests use verified HTTPS and share the existing network-memory
-guard with other downloads. Cluster connection tests and firmware operations
-have priority. Weather is independent of propagation and DXCC alerts.
+Weather data: MET Norway,
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). DX Pilot rounds
+temperatures and maps forecast symbols into its own icons and short labels.
+Attribution is under **Info > Sources** and in web setup, leaving room for the
+larger icon on the clock. The provider's
+[service terms](https://docs.api.met.no/doc/TermsOfService) apply.
 
-A small saved cache binds the grid and response in one committed value, preventing
-a partial cache update from associating the wrong location with a response.
-It survives normal restarts and application updates. The saved retry time avoids
-repeated requests during development restarts. A changed grid ignores the previous
-location's cache. Existing logs, station/Wi-Fi settings and calibration are retained.
+Only a small selection of hourly readings is retained. Downloads and parsing are
+bounded; no full forecast document or additional screen buffer is kept in RAM.
+Requests share the network-memory guard with other downloads. Existing logs,
+station/Wi-Fi settings and touch calibration are retained by an ordinary update.
 
-Readings older than 90 minutes are muted and marked Cached weather. Beyond six
-hours, or if data fails validation, the clock shows an unavailable symbol and
-no temperature unless another valid reading remains. Missing temperature, invalid
-units/codes/times and incomplete JSON never become a false zero-degree reading.
-Weather status is also available in the readable web device-status panel.
+Old readings are muted and marked Cached weather; unavailable or invalid data
+does not become a false zero-degree temperature. Weather is independent of DXCC
+alerts and propagation. Its status is also available in web setup.
 
-Available in both v0.5.0 hardware builds, using the same clock/weather code.
-The 2.8-inch layout and weather fetching were physically checked. The latest
-035C build is compile/package verified; physical checks of its new features
-remain pending.
+The MET Norway weather panel has been physically checked on 2.8-inch ST7789 and
+3.5-inch capacitive displays. The 3.5-inch resistive and 4-inch resistive weather
+builds are compile-checked; their shared large-screen layout uses the same code.

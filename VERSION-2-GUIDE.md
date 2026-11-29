@@ -1,7 +1,9 @@
-# DX Pilot v0.5.3 guide
+# DX Pilot v0.5.5 guide
 
-Version 0.5.3 is available for both the 2.8-inch CYD and 3.5-inch 035C, with
-matching functionality and separate display/touch drivers. Both builds have been installed and checked on their supported hardware.
+All four supported hardware profiles have matching features: 2.8-inch CYD,
+3.5-inch capacitive, 3.5-inch resistive and 4-inch resistive. Select the matching
+installer; the display and touch drivers differ. See [WEATHER-CLOCK.md](WEATHER-CLOCK.md)
+for weather changes and their hardware-check coverage.
 
 Wi-Fi update controls are in Web setup and Info > Sources > Updates.
 See [WIFI-UPDATES.md](WIFI-UPDATES.md). Use the browser installer for a first installation; compatible future releases can then be installed over Wi-Fi.
@@ -28,12 +30,12 @@ the master red-alert switch to receive these alerts. Normal band/mode filters
 and the additional alert-mode choices still apply. Device settings include
 **DX alerts** and **Rarity/time**.
 
-Alerts pulse red three times and remain visible for 30–600 seconds. A repeat
+Alerts pulse red three times and remain visible for 30â€“600 seconds. A repeat
 needs a newly received newer report within your freshness window (default five
-minutes), after the chosen 3–30 minute per-country cooldown. No timer-only repeats.
+minutes), after the chosen 3â€“30 minute per-country cooldown. No timer-only repeats.
 An alert can be dismissed without recording a contact or confirmation.
 
-**Info → My log & DX alerts** shows the summary, country list and recent alerts.
+**Info â†’ My log & DX alerts** shows the summary, country list and recent alerts.
 Clearing the log summary preserves station, Wi-Fi and display settings.
 
 ## Separate propagation and spot modes
@@ -71,3 +73,12 @@ calendar download/save messages and saved-calendar ages, then **Next** again for
 log/calendar file sizes. **Refresh** takes a fresh storage snapshot. Nothing on
 these pages deletes logs, changes settings or restarts the device. A photo helps
 support diagnose problems without needing the local web dashboard.
+
+## Flip the screen
+
+Open **Settings > Display**, tick **Flip screen 180 degrees**, then tap
+**Back > Save settings & restart**. All pages and the startup screen rotate,
+and touch follows the new orientation. The preference survives restarts and
+ordinary firmware updates. Untick and save to change it back. Calibration is
+retained; changing station profile also keeps the orientation. Reset everything
+returns orientation to normal. Web setup offers the same checkbox.

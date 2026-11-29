@@ -2,19 +2,19 @@
 
 ## Supported hardware
 
-Choose the firmware for your board. All supported displays run v0.5.4 with matching functionality. Choose the correct hardware package.
+Choose the firmware for your board. All supported displays run v0.5.5 with matching functionality. Choose the correct hardware package.
 
 - **2.8-inch CYD**, tested standard and Diymore ESP32-32E boards: ILI9341/ILI9341V or supported ST7789 LCD (automatically detected),
-  XPT2046 resistive touch, landscape 320 x 240. Use DX-Pilot-v0.5.4-firmware.zip.
+  XPT2046 resistive touch, landscape 320 x 240. Use DX-Pilot-v0.5.5-firmware.zip.
 - **3.5-inch ESP32-3248S035C**: ST7796 LCD, GT911 capacitive touch, landscape
-  480 x 320. Use DX-Pilot-v0.5.4-cyd35c-firmware.zip.
+  480 x 320. Use DX-Pilot-v0.5.5-cyd35c-firmware.zip.
 
 - **3.5-inch ESP32-32E resistive**, tested ST7796 / XPT2046 shared-SPI board: landscape
-  480 x 320. Use DX-Pilot-v0.5.4-cyd35r-firmware.zip. This is a different firmware
+  480 x 320. Use DX-Pilot-v0.5.5-cyd35r-firmware.zip. This is a different firmware
   from the 035C capacitive build; it asks for three touch-calibration taps.
 
 - **4-inch ESP32-32E E32R40T resistive**: ST7796 LCD, XPT2046 touch, landscape
-  480 x 320. Use DX-Pilot-v0.5.4-cyd40r-firmware.zip.
+  480 x 320. Use DX-Pilot-v0.5.5-cyd40r-firmware.zip.
 
 All supported models need 4 MB ESP32 flash. USB must support data as well as power.
 The 2.8-inch pin assignments are LCD CS15/DC2/SCK14/MOSI13/MISO12/backlight21; touch
@@ -81,3 +81,11 @@ check-ins immediately, without a restart. Your choice survives normal updates.
 Records expire after 90 inactive days; daily de-duplication records after 31 days;
 aggregate totals after 400 days. See the full collection/storage details at
 https://github.com/chrisraynerd/dx-pilot/blob/main/DEVICE-COUNTING.md .
+
+## Screen orientation
+
+If the USB socket needs to be on the opposite side, open **Settings > Display**,
+tick **Flip screen 180 degrees**, then tap **Back > Save settings & restart**.
+The startup screen, pages and touch controls rotate together. Untick and save to
+return to the original orientation. Existing touch calibration is retained.
+The same checkbox is available under Clock and display in web setup.

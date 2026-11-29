@@ -44,9 +44,10 @@ Core source: https://github.com/espressif/arduino-esp32/tree/3.3.12 .
 SDK source: https://github.com/espressif/esp-idf/tree/v5.5.5 .
 Noto source: https://github.com/notofonts/latin-greek-cyrillic .
 
-- Home weather: Open-Meteo, https://open-meteo.com/ ; weather data
+- Home weather: MET Norway, https://api.met.no/ ; Locationforecast data
   under CC BY 4.0, https://creativecommons.org/licenses/by/4.0/ . DX Pilot
-  selects, rounds and maps weather codes to short labels/icons. Model data for
+  selects, rounds and maps forecast symbols to short labels/icons. Credits are
+  available under Info > Sources and in web setup. Model data for
   the grid centre is not a weather-station measurement at the user's antenna.
 - DXCC rarity: Club Log worldwide/all-mode Most Wanted ranking,
   https://clublog.org/mostwanted.php . Rankings are fetched on the user's device,
