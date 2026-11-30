@@ -2,7 +2,9 @@
 
 For JTDX desktop software, see [JTDX Companion](https://github.com/chrisraynerd/jtdx-companion).
 
-Display website: [www.dxpilot.co.uk](https://www.dxpilot.co.uk/). Latest firmware: **0.5.5** for all supported displays.
+Display website: [www.dxpilot.co.uk](https://www.dxpilot.co.uk/). Latest firmware: **0.5.6** for all supported displays.
+
+Version 0.5.6 fixes weather staying blank after an unsuccessful first download, while keeping saved station settings, calibration and imported logs.
 
 **An HF propagation, DX spotting and shack clock display for supported 2.8-inch, 3.5-inch and 4-inch ESP32 touchscreens.**
 
@@ -15,12 +17,12 @@ screen, or select the matching package from [Releases](https://github.com/chrisr
 
 | Display | Firmware package | Controllers |
 | --- | --- | --- |
-| 2.8-inch CYD, tested standard and Diymore boards | [DX-Pilot-v0.5.5-firmware.zip](https://github.com/chrisraynerd/dx-pilot/releases/download/v0.5.5/DX-Pilot-v0.5.5-firmware.zip) | ILI9341 / ILI9341V or supported ST7789, XPT2046 touch; 320 x 240 |
-| 3.5-inch ESP32-3248S035C | [DX-Pilot-v0.5.5-cyd35c-firmware.zip](https://github.com/chrisraynerd/dx-pilot/releases/download/v0.5.5/DX-Pilot-v0.5.5-cyd35c-firmware.zip) | ST7796, GT911 capacitive touch; 480 x 320 |
-| 3.5-inch ESP32-32E resistive (tested shared-SPI board) | [DX-Pilot-v0.5.5-cyd35r-firmware.zip](https://github.com/chrisraynerd/dx-pilot/releases/download/v0.5.5/DX-Pilot-v0.5.5-cyd35r-firmware.zip) | ST7796, XPT2046 resistive touch; 480 x 320 |
-| 4-inch ESP32-32E E32R40T resistive | [DX-Pilot-v0.5.5-cyd40r-firmware.zip](https://github.com/chrisraynerd/dx-pilot/releases/download/v0.5.5/DX-Pilot-v0.5.5-cyd40r-firmware.zip) | ST7796, XPT2046 resistive touch; 480 x 320 |
+| 2.8-inch CYD, tested standard and Diymore boards | [DX-Pilot-v0.5.6-firmware.zip](https://github.com/chrisraynerd/dx-pilot/releases/download/v0.5.6/DX-Pilot-v0.5.6-firmware.zip) | ILI9341 / ILI9341V or supported ST7789, XPT2046 touch; 320 x 240 |
+| 3.5-inch ESP32-3248S035C | [DX-Pilot-v0.5.6-cyd35c-firmware.zip](https://github.com/chrisraynerd/dx-pilot/releases/download/v0.5.6/DX-Pilot-v0.5.6-cyd35c-firmware.zip) | ST7796, GT911 capacitive touch; 480 x 320 |
+| 3.5-inch ESP32-32E resistive (tested shared-SPI board) | [DX-Pilot-v0.5.6-cyd35r-firmware.zip](https://github.com/chrisraynerd/dx-pilot/releases/download/v0.5.6/DX-Pilot-v0.5.6-cyd35r-firmware.zip) | ST7796, XPT2046 resistive touch; 480 x 320 |
+| 4-inch ESP32-32E E32R40T resistive | [DX-Pilot-v0.5.6-cyd40r-firmware.zip](https://github.com/chrisraynerd/dx-pilot/releases/download/v0.5.6/DX-Pilot-v0.5.6-cyd40r-firmware.zip) | ST7796, XPT2046 resistive touch; 480 x 320 |
 
-All profiles have **v0.5.5 functionality** and require 4 MB ESP32 flash. The
+All profiles have **v0.5.6 functionality** and require 4 MB ESP32 flash. The
 3.5-inch and 4-inch profiles use the full 480 x 320 display. Choose the package
 for your exact board and touch controller. Read [INSTALL.md](INSTALL.md) before flashing.
 

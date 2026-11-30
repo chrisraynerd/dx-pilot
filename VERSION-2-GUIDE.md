@@ -1,4 +1,4 @@
-# DX Pilot v0.5.5 guide
+# DX Pilot v0.5.6 guide
 
 All four supported hardware profiles have matching features: 2.8-inch CYD,
 3.5-inch capacitive, 3.5-inch resistive and 4-inch resistive. Select the matching
