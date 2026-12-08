@@ -71,6 +71,27 @@ Settings > Reset can prepare another profile; profile reset retains Wi-Fi and
 touch calibration, while Reset everything also clears Wi-Fi when saved. A saved
 reset is deliberate; normal firmware updating does not reset your station.
 
+## Keyboard or touch problems
+
+Use a stylus on resistive models. If the keyboard opens but ignores presses,
+check that current firmware is installed: 0.5.7 fixes input being blocked during
+routine update checks. If pressing a key selects a different letter or number,
+check touch alignment instead; **Settings > Reset > Calibrate touch again** repeats
+calibration on resistive displays without clearing the station or Wi-Fi profile.
+
+For DIY case assembly, test the keyboard with the final bezel and screws fitted.
+Mounting pressure can disturb resistive touch readings even when large menu
+buttons seem to work. Disconnect power before adjusting mounts. The board must
+be secure without bending it or pressing on the touch surface; if reliable
+touch requires leaving the assembly insecure, correct the mounting fit rather
+than forcing the screws tight. For a supplied assembled unit, contact the
+supplier for help.
+
+Type and delete an unsaved test entry several times at normal speed, check
+Cancel/Back and the edge keys, and repeat after a cold power cycle. Cancel the
+test instead of saving it. A successful calibration or USB-injected keyboard
+test alone does not verify physical typing in the assembled case.
+
 ## Device counting in v0.5.0
 
 Enabled by default: a random installation ID, board model and firmware version
