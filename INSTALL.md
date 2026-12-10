@@ -2,10 +2,10 @@
 
 ## Supported hardware
 
-Choose the firmware for your board. All supported displays run v0.5.7 with matching functionality. Choose the correct hardware package.
+Choose the firmware for your board: v0.5.8 for the 2.8-inch CYD; v0.5.7 for the 3.5-inch and 4-inch models.
 
 - **2.8-inch CYD**, tested standard and Diymore ESP32-32E boards: ILI9341/ILI9341V or supported ST7789 LCD (automatically detected),
-  XPT2046 resistive touch, landscape 320 x 240. Use DX-Pilot-v0.5.7-firmware.zip.
+  XPT2046 resistive touch, landscape 320 x 240. Use DX-Pilot-v0.5.8-firmware.zip.
 - **3.5-inch ESP32-3248S035C**: ST7796 LCD, GT911 capacitive touch, landscape
   480 x 320. Use DX-Pilot-v0.5.7-cyd35c-firmware.zip.
 
@@ -106,7 +106,19 @@ https://github.com/chrisraynerd/dx-pilot/blob/main/DEVICE-COUNTING.md .
 ## Screen orientation
 
 If the USB socket needs to be on the opposite side, open **Settings > Display**,
-tick **Flip screen 180 degrees**, then tap **Back > Save settings & restart**.
-The startup screen, pages and touch controls rotate together. Untick and save to
-return to the original orientation. Existing touch calibration is retained.
-The same checkbox is available under Clock and display in web setup.
+then tick **Flip screen 180 degrees**.
+
+On the **2.8-inch CYD with 0.5.8**, tap **Apply** on that page. The display and
+touch rotate immediately, a saved confirmation appears, and no restart is needed.
+Brightness, automatic dimming and night shading use the same Apply button.
+Station, Wi-Fi and cluster details are not saved or changed by this operation.
+
+On the 3.5-inch and 4-inch models with 0.5.7, use **Back > Save settings & restart**.
+The checkbox under Clock and display in web setup also uses the full save/restart
+path. Existing touch calibration is retained in either case.
+
+To prepare a 2.8-inch unit for its buyer, choose the required display settings,
+tap Apply, then Back. Callsign, locator and Wi-Fi can stay blank, and cluster
+can stay enabled. Switch off: the saved orientation remains and the next boot
+opens Settings for the buyer. Full Save settings & restart still checks the
+station/cluster setup when completing the profile.

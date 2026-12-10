@@ -76,9 +76,16 @@ support diagnose problems without needing the local web dashboard.
 
 ## Flip the screen
 
-Open **Settings > Display**, tick **Flip screen 180 degrees**, then tap
-**Back > Save settings & restart**. All pages and the startup screen rotate,
-and touch follows the new orientation. The preference survives restarts and
-ordinary firmware updates. Untick and save to change it back. Calibration is
-retained; changing station profile also keeps the orientation. Reset everything
-returns orientation to normal. Web setup offers the same checkbox.
+Open **Settings > Display**, then tick **Flip screen 180 degrees**.
+
+On the **2.8-inch CYD with 0.5.8**, tap **Apply**. Display and touch rotate
+immediately, with a saved confirmation and no restart. The same button saves
+brightness, automatic dimming and night shading. It leaves station, Wi-Fi and
+cluster details untouched, so a unit can keep cluster enabled and blank station
+fields for its buyer; incomplete profiles open Settings again at power-on.
+
+On the 3.5-inch and 4-inch models with 0.5.7, use **Back > Save settings & restart**.
+Web setup also retains its full save/restart path. The preference survives
+restarts and ordinary firmware updates. Untick and apply/save to change it back.
+Calibration is retained; changing station profile also keeps orientation.
+Reset everything returns orientation to normal.

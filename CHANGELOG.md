@@ -1,5 +1,18 @@
 # DX Pilot release history
 
+## 0.5.8 — 10 December 2026 — 2.8-inch CYD
+
+- Add Display > Apply for immediate, saved screen flip, brightness, dimming and
+  night shading without restarting or completing station setup.
+- Preserve blank callsign/locator/Wi-Fi fields and enabled cluster when preparing
+  a unit for its buyer. Incomplete profiles still open Settings at power-on.
+- Display Apply saves only display preferences; unrelated draft/profile/log
+  changes are not committed. Full profile Save keeps its validation and restart.
+- Physically verified on a fresh 2.8-inch ST7789 unit, including confirmation,
+  touch alignment and cold-start retention. The stable build changes only the
+  tested prototype's version label.
+- This release contains 2.8-inch firmware only. Other models remain on 0.5.7.
+
 ## 0.5.7 — 6 December 2026
 
 - Fix on-device keyboard input being discarded during routine firmware checks.
